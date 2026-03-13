@@ -1,0 +1,85 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: var(--space-8);
+}
+
+.header h1 {
+  font-size: 2rem;
+  margin-bottom: var(--space-2);
+}
+
+.header p {
+  color: var(--text-muted);
+}
+
+.tableCard {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.table th, .table td {
+  padding: var(--space-4) var(--space-6);
+  border-bottom: 1px solid var(--border);
+}
+
+.table th {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  background: var(--bg-secondary);
+}
+
+.table tr:last-child td {
+  border-bottom: none;
+}
+
+.titleCell {
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.dateCell, .viewsCell {
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}
+
+.actionsCell {
+  display: flex;
+  gap: var(--space-3);
+}
+
+.editBtn, .deleteBtn {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  cursor: pointer;
+  background: none;
+  border: none;
+  transition: color var(--trans-fast);
+}
+
+.editBtn { color: var(--accent-secondary); }
+.editBtn:hover { color: var(--accent-primary); }
+
+.deleteBtn { color: var(--danger); opacity: 0.8; }
+.deleteBtn:hover { opacity: 1; }
+
+.loading {
+  display: flex;
+  justify-content: center;
+  padding: var(--space-12);
+}
+
+.emptyCell {
+  text-align: center;
+  padding: var(--space-12) !important;
+  color: var(--text-muted);
+}

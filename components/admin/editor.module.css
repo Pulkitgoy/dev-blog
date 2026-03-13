@@ -1,0 +1,116 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-8);
+}
+
+.headerLeft {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.backLink {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  font-weight: 500;
+  transition: color var(--trans-fast);
+}
+
+.backLink:hover { color: var(--text-primary); }
+
+.header h1 {
+  font-size: 2rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: var(--space-6);
+  align-items: start;
+}
+
+.editorCard {
+  padding: var(--space-6);
+  min-height: 600px;
+  display: flex;
+  flex-direction: column;
+}
+
+.quillWrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Override ReactQuill styles for dark mode */
+.quillWrapper :global(.quill) {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.quillWrapper :global(.ql-toolbar) {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border) !important;
+  border-top-left-radius: var(--radius-md);
+  border-top-right-radius: var(--radius-md);
+}
+
+.quillWrapper :global(.ql-container) {
+  border: 1px solid var(--border) !important;
+  border-top: none !important;
+  border-bottom-left-radius: var(--radius-md);
+  border-bottom-right-radius: var(--radius-md);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  background: var(--bg-secondary);
+  flex: 1;
+}
+
+.quillWrapper :global(.ql-editor) {
+  min-height: 400px;
+  color: var(--text-primary);
+}
+
+.quillWrapper :global(.ql-stroke) { stroke: var(--text-secondary); }
+.quillWrapper :global(.ql-fill) { fill: var(--text-secondary); }
+.quillWrapper :global(.ql-picker) { color: var(--text-secondary); }
+.quillWrapper :global(.ql-picker-options) { background: var(--bg-card); border-color: var(--border); }
+
+.sideCol {
+  position: sticky;
+  top: var(--space-6);
+}
+
+.sideTitle {
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  margin-bottom: var(--space-4);
+  padding-bottom: var(--space-3);
+  border-bottom: 1px solid var(--border);
+}
+
+.coverPreview {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  margin-top: var(--space-3);
+  border: 1px solid var(--border);
+}
+
+.tagsList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+@media (max-width: 1024px) {
+  .grid { grid-template-columns: 1fr; }
+  .sideCol { position: static; }
+}
